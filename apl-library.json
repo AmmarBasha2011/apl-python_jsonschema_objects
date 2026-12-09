@@ -1,20 +1,20 @@
 {
-  "name": "python_jsonschema_objects",
-  "package": "python-jsonschema-objects",
-  "version": "1.0.0",
-  "title": "مكتبة python_jsonschema_objects — مكتبة python_jsonschema_objects للغة APL للغة APL",
-  "description": "مكتبة python_jsonschema_objects للغة APL. كلمات عربية للغة APL تلف حزمة python_jsonschema_objects.",
-  "entry": "python_jsonschema_objects_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-jsonschema-objects"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_jsonschema_objects"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_jsonschema_objects"
+ "name": "python_jsonschema_objects",
+ "package": "python-jsonschema-objects",
+ "version": "1.0.0",
+ "title": "مكتبة python_jsonschema_objects للغة APL",
+ "description": "مكتبة python_jsonschema_objects للغة APL. كلمات عربية للغة APL تلف حزمة python_jsonschema_objects.",
+ "entry": "python_jsonschema_objects_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-jsonschema-objects"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_jsonschema_objects"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_jsonschema_objects"
 }
